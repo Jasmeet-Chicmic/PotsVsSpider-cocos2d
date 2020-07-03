@@ -1,0 +1,22 @@
+{
+    "project_type": "javascript",
+    "debugMode" : 1,
+    "showFPS" : false,
+    "frameRate" : 60,
+    "id" : "gameCanvas",
+    "renderMode" : 0,
+    "engineDir":"frameworks/cocos2d-html5",
+
+    "modules" : ["cocos2d"],
+
+    "jsList" : [
+        "src/CMConstants.js",
+        "src/resource.js",
+        "src/Utility.js",
+        "src/MainMenuScene.js",
+        "src/TutorialScene.js",
+        "src/FlatTiles.js",
+        "src/GameScene.js",
+        "src/jiogames_sp_wrapper.js"
+    ]
+}

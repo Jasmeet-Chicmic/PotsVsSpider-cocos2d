@@ -1,5 +1,6 @@
 {
     "project_type": "javascript",
+
     "debugMode" : 1,
     "showFPS" : false,
     "frameRate" : 60,
@@ -7,16 +8,22 @@
     "renderMode" : 0,
     "engineDir":"frameworks/cocos2d-html5",
 
-    "modules" : ["cocos2d"],
+    "modules" : ["cocos2d","extensions","gui", "box2d"],
 
     "jsList" : [
-        "src/CMConstants.js",
         "src/resource.js",
-        "src/Utility.js",
-        "src/MainMenuScene.js",
-        "src/TutorialScene.js",
-        "src/FlatTiles.js",
-        "src/GameScene.js",
+        "src/Constants.js",
+        "src/CMUtility.js",
+        "src/MainMenu.js",
+        "src/Tutorial.js",
+        "src/Pot.js",
+        "src/GamePlay.js",
+        "src/HUDLayer.js",
+        "src/PauseLayer.js",
+        "src/GameOverLayer.js",
+        "src/DE_ParentObjectForPhysics.js",
+        "src/DE_Obstacle.js",
+        "src/UserData.js",
         "src/jiogames_sp_wrapper.js"
     ]
 }

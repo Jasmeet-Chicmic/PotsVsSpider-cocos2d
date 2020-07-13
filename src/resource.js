@@ -1,40 +1,32 @@
-
 var res = {
-    //sounds
-    kSoundButtonPressed                         :       kDirSounds +   "btnTap.mp3",
-    kSoundNewColor                              :       kDirSounds  +  "explodeE.mp3",
-    kSoundMergeTile                             :       kDirSounds  +  "merge.mp3",
-    kSoundShiftTiles                            :       kDirSounds  +  "shift.mp3",
-    kSoundClapping                              :       kDirSounds  +  "clapping.wav",
-    kSoundMoveEnded                             :       kDirSounds  +  "beep.mp3",
+    Splash_png                          :           "res/Background/splash.png",
+    gameBlur_night                      :           "res/Background/gameBlur_night.png",
+    gameBlur_day                        :           "res/Background/gameBlur_day.png",
+    GameResource_plist                  :           "res/Plist/GameResource.plist",
+    GameResource_png                    :           "res/Plist/GameResource.png",
+    // PotResource_plist                   :           "res/Plist/GamePots.plist",
+    // PotResource_png                     :           "res/Plist/GamePots.png",
+    // SpiderBlast_Plist                   :           "res/Plist/SpiderBlast.plist",
+    // SpiderBlast_Png                     :           "res/Plist/SpiderBlast.png",
+    //
+    // SpiderWalkAnimation_Plist           :           "res/Plist/SpiderWalkAnimation.plist",
+    // SpiderWalkAnimation_Png             :           "res/Plist/SpiderWalkAnimation.png",
 
-    //PLIST DATA FILES
-    kChallengePlist                             :       "res/ChallengeList.plist",
-    kColorListPlist                             :       "res/colourList.plist",
-    kParticlePlist                              :       "res/particle.plist",
-    kParticleColorPlist                         :       "res/particleColor.plist",
-    kTileSplashPlist                            :       "res/tileSplash_1.plist",
+    NoOfSpiders                         :           "res/Plist/NoOfSpiders.plist",
+    tutorial_1                          :           "res/Background/tut_1.png",
+    tutorial_2                          :           "res/Background/tut_2.png",
+    wall_night                          :           "res/Background/wall_night.png",
+    wall                                :           "res/Background/wall.png",
+    bg_night                            :           "res/Background/bg_night.png",
+    bg                                  :           "res/Background/bg.png",
 
-    //Plist PngFiles'
-    kCommonGraphicsSpritesheetPlist             :       kDirGameResources + "commonGraphics.plist",
-    kCommonGraphicsSpritesheetPng               :       kDirGameResources + "commonGraphics.png",
-
-    //GameResources
-    kTutorial_1Png                              :       kDirGameResources + "Tutorial_1.png",
-    kTutorial_2Png                              :       kDirGameResources + "Tutorial_2.png",
-    kTutorial_3Png                              :       kDirGameResources + "Tutorial_3.png",
-    kSplashPNG                                  :       kDirGameResources + "splash.png",
-    kSpriteBackground                           :       kDirGameResources + "background.png",
-    kGridBoundary                               :       kDirGameResources + "GridBoundary.png",
-    //FONTS
-    kFontArialTTF                               :       kDirFonts + "arial.ttf",
-    kFontCarrosserieRegular                     :       kDirFonts + "fontCarrosserieRegular.fnt",
-    kFontErieBlack                              :       kDirFonts + "fontErieBlack.fnt",
-    kFontErieWhite                              :       kDirFonts + "fontErieWhite.fnt",
-    kMarkerFeltTTF                              :       kDirFonts + "Marker Felt.ttf",
-    kGameOverFont                               :       kDirFonts + "OpenSans-Regular.ttf",
-    kGameFont                                   :       kDirFonts + "OpenSans-Semibold.ttf",
-
+    pvs_Bonus_Sound                     :           "res/Sounds/pvs_Bonus.mp3",
+    pvs_button_Sound                    :           "res/Sounds/pvs_button.mp3",
+    pvs_GameMusic_Sound                 :           "res/Sounds/pvs_GameMusic.mp3",
+    pvs_miss_Sound                      :           "res/Sounds/pvs_miss.mp3",
+    pvs_potpurchase_Sound               :           "res/Sounds/pvs_potpurchase.mp3",
+    pvs_spide_pot_collision_Sound       :           "res/Sounds/pvs_spide_pot_collision.mp3",
+    pvs_tapPot_Sound                    :           "res/Sounds/pvs_tapPot.mp3",
 
 };
 

@@ -46,43 +46,27 @@
  }
  *
  */
-
-// var jioGameSDK = new Jiogames();
-
+var jioGamesSDK = new Jiogames();
 cc.game.onStart = function(){
     if(!cc.sys.isNative && document.getElementById("cocosLoading")) //If referenced loading.js, please remove it
         document.body.removeChild(document.getElementById("cocosLoading"));
-
     // Pass true to enable retina display, disabled by default to improve performance
-    cc.view.enableRetina(false);
+    cc.view.enableRetina(true);
     // Adjust viewport meta
     cc.view.adjustViewPort(true);
     // Setup the resolution policy and design resolution size
-    cc.view.setDesignResolutionSize(768, 1024, cc.ResolutionPolicy.SHOW_ALL);
+    if (cc.sys.isMobile)
+        cc.view.setDesignResolutionSize(768, 1024, cc.ResolutionPolicy.FIXED_HEIGHT);
+    else
+        cc.view.setDesignResolutionSize(768, 1024, cc.ResolutionPolicy.SHOW_ALL);
     // The game will be resized when browser size change
     cc.view.resizeWithBrowserSize(true);
-
-    if(!Utility.getFirstGamePlay()){ //it means app is launching first time
-        localStorage.setItem(kBrownFirstTimeCome, true);
-        localStorage.setItem(kParrotFirstTimeCome, true);
-        localStorage.setItem(kBlueFirstTimeCome, true);
-        localStorage.setItem(kSkyBlueFirstTimeCome, true);
-        localStorage.setItem(kGreenFirstTimeCome, true);
-        localStorage.setItem(kNewColorFirstTimeCome, true);
-    }
-
-
-    cc._loaderImage = res.kSplashPNG;
-    Utility.setColorForBackgrounds(184,55,66);
+    cc._loaderImage = res.Splash_png;
     //load resources
-    cc.LoaderScene.preload(g_resources, function () {
-        Utility.addSpriteSheets(res.kCommonGraphicsSpritesheetPlist,res.kCommonGraphicsSpritesheetPng);
-        if(!Utility.getFirstGamePlay()){
-            cc.director.runScene(new TutorialScene(false));
-        }else {
-            cc.director.runScene(new CMMainMenuScene());
-        }
 
+    cc.LoaderScene.preload(g_resources, function () {
+        CMUtility.addSpriteSheet(res.GameResource_plist, res.GameResource_png);
+        cc.director.runScene(new MainMenuScene());
     }, this);
 };
 cc.game.run();

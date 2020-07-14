@@ -21,13 +21,11 @@ var MainMenuLayer = cc.Layer.extend({
         this.winSize = cc.winSize;
         // //JIO SDK INITIALISATION
         jioGamesSDK.showAd(kJioAdsInterestialID, kGamePackage);
-        //
         if (cc.audioEngine.isMusicPlaying()) {
             cc.audioEngine.setMusicVolume(CMUtility.getSoundValue());
         }else {
             cc.audioEngine.playMusic(res.pvs_GameMusic_Sound,true);
         }
-        console.log(cc.winSize);
         //Code below
         if (CMUtility.getNightModeOn()) {
             this.mainScreen = new cc.Sprite(res.gameBlur_night);

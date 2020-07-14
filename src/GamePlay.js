@@ -27,7 +27,6 @@ var GameLayer = cc.Layer.extend({
     Ispot3 : null,
     Ispot4 : null,
     Ispot5 : null,
-    IsTapSoundPause : null,
     IsSpiderRemovedWithPot : null,
     IsSpiderRescheduled : null,
     isGameOver : false,

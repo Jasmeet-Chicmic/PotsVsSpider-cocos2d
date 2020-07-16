@@ -648,11 +648,7 @@ var GameLayer = cc.Layer.extend({
         for(var index = 0; index < this.spiderArray.length ; index ++){
             var spider = this.spiderArray[index];
             var virtualSpider = this.virtualSpiderArray[index];
-
-
-
             spider.body.SetPositionAndAngle(new b2Vec2(virtualSpider.getPositionX() / PTM_RATIO, virtualSpider.getPositionY() / PTM_RATIO), cc.degreesToRadians(0));
-
             // spider.body.SetTransform(new b2Vec2(virtualSpider.getPositionX() / PTM_RATIO, virtualSpider.getPositionY() / PTM_RATIO), 0);
         }
 
@@ -679,9 +675,9 @@ var GameLayer = cc.Layer.extend({
                 var spider = this.spiderArray[newIndex];
                 var virtualSpider = this.virtualSpiderArray[newIndex];
 
-                var potRect = cc.rect(potSprite.getPositionX()- potSprite.getContentSize().width / 2, potSprite.getPositionY() - potSprite.getContentSize().height * 0.72, potSprite.getContentSize().width, potSprite.getContentSize().height * 1);
+                var potRect = cc.rect(potSprite.getPositionX()- potSprite.getContentSize().width / 2, potSprite.getPositionY() - potSprite.getContentSize().height * 0.1, potSprite.getContentSize().width, potSprite.getContentSize().height * 0.5);
 
-                if(cc.rectIntersectsRect(virtualSpider.getBoundingBox(), potRect)){
+                if(cc.rectIntersectsRect(virtualSpider.getBoundingBox(), potRect)) {
                     if (this.maxCountSpider != 0)
                         this.countSpider++;
 
@@ -716,7 +712,6 @@ var GameLayer = cc.Layer.extend({
 
 
                 if (!this.IsSpiderRemovedWithPot && this.countSpider == this.maxCountSpider) {
-                    cc.log("countSpider" + this.countSpider + "maxCountSpider"+this.maxCountSpider);
                     this.countPotMovementDown++;
                     this.countSpider = 0;
                     for (var index = 0 ; index < kNoOfPots ; index++) {
@@ -875,7 +870,6 @@ var GameLayer = cc.Layer.extend({
 
 
     addContactListenerClass : function () {
-
         var listener = new b2ContactListener;
         listener.BeginContact = function(contact) {
             var worldManifold = new b2WorldManifold;

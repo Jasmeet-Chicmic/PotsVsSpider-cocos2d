@@ -53,10 +53,10 @@ var GameOverLayer = cc.Layer.extend({
         var labelBestScore;
         if (!CMUtility.getGameMode()){
             labelBestScore  = new cc.LabelTTF(""+CMUtility.getBestScore(), kTagTrebuchetFont, 25);
-            jioGamesSDK.postScore(CMUtility.getBestScore());
+            // jioGamesSDK.postScore(CMUtility.getBestScore());
         }else{
             labelBestScore  = new cc.LabelTTF(""+CMUtility.getBestScoreEasy(), kTagTrebuchetFont, 25);
-            jioGamesSDK.postScore(CMUtility.getBestScoreEasy());
+            // jioGamesSDK.postScore(CMUtility.getBestScoreEasy());
         }
         labelBestScore.setAnchorPoint(cc.p(0.5, 0));
         labelBestScore.setPosition(cc.p(board.getContentSize().width * 0.5, board.getContentSize().height * 0.0));
@@ -72,8 +72,8 @@ var GameOverLayer = cc.Layer.extend({
         this.addChild(spiderKilled);
 
         // Adding JioAds
-        jioGamesSDK.showAd(kJioAdsInterestialID, kGamePackage);
-        jioGamesSDK.cacheAd(kJioAdsInterestialID, kGamePackage);
+        // jioGamesSDK.showAd(kJioAdsInterestialID, kGamePackage);
+        // jioGamesSDK.cacheAd(kJioAdsInterestialID, kGamePackage);
         //END
 
         this.restartBtn = new cc.MenuItemSprite(

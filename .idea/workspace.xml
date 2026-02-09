@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="57a2289c-ebbd-4cbe-8946-10e0117df854" name="Default" comment="" />
+    <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CreatePatchCommitExecutor">
+    <option name="PATCH_PATH" value="" />
+  </component>
+  <component name="FavoritesManager">
+    <favorites_list name="BlackNewJS" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="1e4NqzIyq1WYmhIeAguNFNvdkek" />
+  <component name="PropertiesComponent">
+    <property name="HbShouldOpenHtmlAsHb" value="" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="js-jscs-nodeInterpreter" value="/usr/local/bin/node" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="restartRequiresConfirmation" value="false" />
+  </component>
+  <component name="RunDashboard">
+    <option name="ruleStates">
+      <list>
+        <RuleState>
+          <option name="name" value="ConfigurationTypeDashboardGroupingRule" />
+        </RuleState>
+        <RuleState>
+          <option name="name" value="StatusDashboardGroupingRule" />
+        </RuleState>
+      </list>
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="index.html" type="JavascriptDebugType" temporary="true" nameIsGenerated="true" uri="http://localhost:63342/BlackNewJS/index.html">
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="js.build_tools.gulp">
+      <node-interpreter>project</node-interpreter>
+      <node-options />
+      <gulpfile />
+      <tasks />
+      <arguments />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="mocha-javascript-test-runner">
+      <node-interpreter />
+      <node-options />
+      <working-directory>$PROJECT_DIR$</working-directory>
+      <pass-parent-env>true</pass-parent-env>
+      <ui>bdd</ui>
+      <extra-mocha-options />
+      <test-kind>DIRECTORY</test-kind>
+      <test-directory />
+      <recursive>false</recursive>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JavaScript Debug.index.html" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration" cleanupOnStartRun="true">
+    <configuration>$USER_HOME$/.subversion</configuration>
+    <supportedVersion>125</supportedVersion>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="57a2289c-ebbd-4cbe-8946-10e0117df854" name="Default" comment="" />
+      <created>1463548332234</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1463548332234</updated>
+      <workItem from="1473826636666" duration="1000" />
+      <workItem from="1513925234415" duration="628000" />
+      <workItem from="1523367662675" duration="73000" />
+      <workItem from="1593577101064" duration="16000" />
+      <workItem from="1593577382060" duration="51000" />
+      <workItem from="1593577525854" duration="88000" />
+      <workItem from="1593577630122" duration="18917000" />
+      <workItem from="1593662100013" duration="11731000" />
+      <workItem from="1593688894586" duration="1862000" />
+      <workItem from="1594021589649" duration="311000" />
+      <workItem from="1594030432484" duration="135000" />
+      <workItem from="1594037404592" duration="610000" />
+      <workItem from="1594097667478" duration="8894000" />
+      <workItem from="1594116899393" duration="1209000" />
+      <workItem from="1594124751249" duration="844000" />
+      <workItem from="1594184947545" duration="914000" />
+      <workItem from="1594364526499" duration="230000" />
+      <workItem from="1594365077656" duration="1000" />
+      <workItem from="1594365965577" duration="1064000" />
+      <workItem from="1594367389495" duration="187000" />
+      <workItem from="1594368025534" duration="97000" />
+      <workItem from="1594369032512" duration="7789000" />
+      <workItem from="1594618286438" duration="550000" />
+      <workItem from="1594643718143" duration="1198000" />
+      <workItem from="1594725872833" duration="715000" />
+      <workItem from="1594729906117" duration="298000" />
+      <workItem from="1594890157574" duration="2298000" />
+      <workItem from="1594902378726" duration="941000" />
+      <workItem from="1594959546147" duration="353000" />
+      <workItem from="1595215883892" duration="1698000" />
+      <workItem from="1595569737427" duration="75000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="Vcs.Log.UiProperties">
+    <option name="RECENTLY_FILTERED_USER_GROUPS">
+      <collection />
+    </option>
+    <option name="RECENTLY_FILTERED_BRANCH_GROUPS">
+      <collection />
+    </option>
+  </component>
+</project>
